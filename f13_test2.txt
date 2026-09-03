@@ -1,0 +1,16 @@
+Q1: What is DOM?
+Ans: DOM stands for document object model. JS is used to make interface interactive by api called DOM.It reflows/repaints the entire page.
+
+Q2: What are 5 DOM manipulation functions?
+Ans: createElement(),qyerySelector(),append(),remove(),setAttribute().
+
+Q3: What is the meaning of asynchronous operations?
+Ans:The time taking code is asynchronous code and the promise object represents the eventual completion /failure of an Asynchronous operation.
+It has 3 states rejected,resolved,pending.
+
+Q4: What is virtual DOM?
+Ans: Virtual DOM is a lightweight in-memory representation of the Real DOM that helps efficiently update only the parts of the UI that have 
+changed.
+
+Q5: How react responds fast to user actions?
+Ans:React responds fast to user actions mainly by efficiently updating the UI instead of reloading the whole webpage.
