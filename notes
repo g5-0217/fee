@@ -1,0 +1,34 @@
+8/12/26
+Notes App
+which files are there in notes app
+what is the need of those files
+describe what is written there in each file
+describe flow of the system
+//
+
+1 main.jsx,app.jsx,signIn.jsx,signUp.jsx,protected.jsx,session.jsx,supabaseClient.js,useNotesStore.js
+
+2 main.jsx:to start react application and perform routing
+app.jsx:shows which all files are to be present in the system
+signIn.jsx: to signIn the app where authentication is also performed
+signUp.jsx:to get access if already a user
+protected.jsx:protect dashboard from unauthorized user
+supabaseClient.js:to connect our application to supabase and get the access of its features
+useNotesStore.js: make use of functions like add,update,delete,search the notes
+
+3 main.jsx: Starts the React application.
+App.jsx: Controls the main application structure.
+SignIn.jsx: Takes email and password from the user.
+SignUp.jsx: Registers a new user.
+Home.jsx: Displays the notes application interface.
+Protected.jsx: Checks whether the user is logged in before allowing access
+
+4 start->main.jsx->signIn/signUp->Home page
+User opens the Notes App.
+The app displays the Login and Signup options.
+New users create an account, and existing users log in.
+The app checks the user's login details through Supabase.
+If login is successful, the user enters the Home page.
+The user can create, view, edit and delete notes.
+Notes are saved in the database.
+When the user logs out, they return to the Login page.
